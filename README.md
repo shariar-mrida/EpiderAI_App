@@ -1,4 +1,4 @@
-# Another Silly Vibe Coded APP
+# Another Silly Vibe Coded APP Which is just a MockUp
 
 # How to Install
 **Download the apk**
